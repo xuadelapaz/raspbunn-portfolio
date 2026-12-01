@@ -1,0 +1,225 @@
+:root{
+    --life-bg:white;
+    --study-headText-color: Pink;
+    --study-headLine-color:black;
+
+    --life-map-container-bg:#ffbbfa ;
+
+    --life-headText-color:#4f0e4b;
+    --life-headLine-color:black;
+
+    --text-Tag: #5e285a ;
+
+    --yearline-textcolor:#4f0e4b;
+    --yearline-bg:black;
+
+    --arrow-color: black;
+    
+}
+
+.studyWrap{
+    display: flex;
+    justify-content:  center ;
+  
+    height: 100%;
+}
+
+.studyContainer{
+    font-family: Roboto;
+}
+
+.studyHeadText{
+    display: flex;
+    align-items: center;      
+    text-align: center;
+    gap: 20px;                
+    color: var(--study-headText-color) ;           
+    font-size: 2rem;
+    font-weight: bold;
+    width: auto;
+    margin: 0px 30px 0px 5px ;
+  
+    padding: 20px 0px 20px 0px;    
+}
+
+.studyHeadText::before, .studyHeadText::after{
+    height: 2px;
+    content: "";
+    flex: 1;
+    background-color: var(--study-headLine-color) ;
+}
+
+.lifeHeadText{
+    display: flex;
+    align-items: center;      
+    text-align: center;
+    gap: 20px;                
+    color: var(--life-headText-color) ;           
+    font-size: 2rem;
+    font-weight: bold;
+    width: auto;
+    padding: 10px 5px;
+    margin-right: 30px;
+}
+
+.lifeText{
+    width: calc(96% - 10px);
+    color: var(--text-Tag) ;
+    padding: 10px 40px 10px 5px;
+}
+
+.timeLineWrap{
+    display:flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 40px 40px;
+    width: calc (100% - 10px);
+    margin: 20px 30px 20px 5px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--life-map-container-bg);
+    box-shadow: 5px 5px 5px rgb(0, 0, 0, 0.5);
+}
+.timeContainer{
+    display: grid;
+    flex-direction: row;
+}
+
+.timeD{
+    padding: 0px;
+    margin: 0px;
+  
+
+}
+
+.timeText{
+    padding: 10px 0px;
+    margin: 10px 10px;
+    text-align: justify;
+}
+
+.sideItemsWrap{
+    display: flex;
+    justify-content: start;
+    position: relative;
+    flex-direction: row;
+    
+
+}
+.sideItems{
+    display: inline-block;
+    justify-content: center;
+    align-items: center ;
+    padding: 57.5px 0px 10px 0px;
+   
+}
+.timeItems{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 20px;
+    font-size: 10px;
+    font-weight: 500;
+    border-radius: 10px;
+    border: solid 1px black;
+    margin: 0px;
+    z-index: 2;
+    background-color: var(--life-bg);
+   margin: 35px 10px;
+    
+}
+
+.lifeGoals{
+ width:   120px;
+ margin: 0px;
+}
+.lifeGoalsWrap{
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    margin-left: 4px;
+}
+
+.yearLine{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 10px 20px 10px;
+    color: var(--yearline-textcolor);
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.yearLine::after{
+    content: "";
+    flex: 1;
+    height: 1.5px;
+    background-color: var(--yearline-bg);
+    margin-left: 10px;
+}
+
+/*Branching Arrow of Nodes*/
+.arrowline{
+    display: flex;
+    justify-content: center;
+    margin: 0px 0px 0px 30px;
+    height: 100px;
+   
+}
+.arrow{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 15px 0 15px;
+    box-sizing: border-box;
+    margin:  0px 0px 0px;
+    z-index: 1;
+    height: 50px;
+    width: 2px;
+    border-radius:  0px 0px 0px 10px;
+    border-left: solid 2px var(--arrow-color);
+    border-bottom: solid 2px var(--arrow-color);
+}
+.arrow::after{
+    content: "";
+    position: absolute;
+    transform: translate(20px,21.5px);
+    width: 15px;
+    height: 15px;
+    background-color: var(--arrow-color) ;
+    clip-path: polygon(0% 0%, 100% 50%, 0% 100%);
+
+}
+
+.smartItem {
+    display: grid;
+    
+  grid-template-columns: 125px 1fr;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+
+.smartItem:last-child {
+  margin-bottom: 0;
+}
+
+.smartTag {
+  display: flex;
+  justify-content: center;
+  background-color: #450D57; /* Matches your brand deep plum */
+  width: max-content;
+  height: max-content;
+  color: #FFFFFF;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  margin-right: 4px;
+}
+
+.textTag{
+    color: var(--text-Tag);
+}

@@ -1,0 +1,116 @@
+:root {
+    --about-img: blue;
+    --nametext-color:white;
+}
+
+.alertSection2HH{
+    display: grid;
+    grid-template-columns: 500px 1fr;
+
+}
+.aboutImgWrapper{
+     display: flex;
+    justify-content: center;
+}
+.aboutImg{
+   
+    padding: 10px 0px;
+    object-fit: contain;
+    background-size: cover;
+    height:450px;
+}
+.nameAbout{
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex-direction: column;
+    overflow-y: auto;
+    max-height: 350px;
+    padding: 20px 20px 40px 20px;
+    margin-bottom: px;
+}
+
+.nameText{
+    font-family: Roboto;
+    color: var(--nametext-color) ;
+    font-size: 35px;
+
+
+
+}
+.description{
+    font-family: Roboto;
+    color: var(--nametext-color);
+    padding: 0px 0px 10px 0px;
+    text-align: justify;
+    font-size: 20px;
+    
+}
+
+.slink{
+    color: pink !important;
+    text-decoration: none;
+}
+
+
+.nameAbout::-webkit-scrollbar {
+    width: 10px;
+
+}
+
+
+.nameAbout::-webkit-scrollbar-thumb{
+    background-color: var(--scrollbar-color);
+    border-radius: 10px;
+    border: 2px solid transparent; 
+    background-clip: content-box;
+    
+}
+
+.nameAbout::-webkit-scrollbar-track{
+    margin: 0px 0px ;
+    background-color: var(--scroollbar-bg);
+    border-radius: 20px;
+    padding: 0px 10px;
+    margin-bottom: 20px;
+    width: 5px;
+    
+}
+
+.paddingSize{
+    padding: 10px 0px;
+}
+
+.strengthWrap{
+    padding-top: 800px;
+}
+
+.personalityVideo{
+    margin: 10px 0px;
+    border-radius: 20px;
+    background-color: white;
+    border: solid 2px white;
+}
+.legends{
+    object-fit: cover;
+    height: 100px;
+    padding: 10px 0px;
+}
+
+
+.Biography{
+    margin-top: 30px;
+}
+
+.mission{
+   
+    margin: 0;
+}
+
+.missionImg{
+    padding: 10px 0px;
+    object-fit:cover;
+    background-size: cover;
+    width: 98%;
+}
+
